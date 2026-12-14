@@ -6,8 +6,8 @@ require (
 	github.com/dlclark/regexp2 v1.12.0
 	github.com/oschwald/maxminddb-golang v1.13.1
 	github.com/redis/go-redis/v9 v9.24.1
-	golang.org/x/sys v0.50.0
-	golang.org/x/text v0.44.0
+	golang.org/x/sys v0.51.0
+	golang.org/x/text v0.45.0
 )
 
 require (
